@@ -1,0 +1,8 @@
+[terminal]
+vt = 1
+
+[default_session]
+# greetd starts the greeter with an empty environment: pass the same keyboard
+# layout as Hyprland (input.lua) so the password is typed in Colemak.
+command = "env XKB_DEFAULT_LAYOUT=us XKB_DEFAULT_VARIANT=colemak XKB_DEFAULT_OPTIONS=ctrl:nocaps /usr/bin/noctalia-greeter-session"
+user = "greetd"

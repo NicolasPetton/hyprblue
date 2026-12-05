@@ -1,0 +1,4 @@
+# Stable /dev/dri/amd-igpu symlink to the AMD iGPU's card node
+# (card0/card1 numbering isn't stable across boots).
+# Used as AQ_DRM_DEVICES in ~/.config/hypr/monitors.lua.
+KERNEL=="card*", SUBSYSTEM=="drm", DRIVERS=="amdgpu", SYMLINK+="dri/amd-igpu"

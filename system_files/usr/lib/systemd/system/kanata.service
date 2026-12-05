@@ -1,0 +1,10 @@
+[Unit]
+Description=Kanata Service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/kanata -c /etc/kanata.kbd
+Restart=no
+
+[Install]
+WantedBy=default.target
