@@ -22,6 +22,19 @@ dnf5 -y install --nogpgcheck \
 dnf5 -y install --enablerepo=terra noctalia-greeter
 dnf5 config-manager setopt 'terra*.enabled=0'
 
+# Android connect
+dnf5 -y copr enable zeno/scrcpy
+ANDROIDCONNECT_PKGS=(
+    kdeconnectd
+    fuse-sshfs
+    scrcpy
+    android-tools
+)
+
+dnf5 -y install "${ANDROIDCONNECT_PKGS[@]}"
+dnf5 -y install /tmp/akmods-common/kmods/kmod-v4l2loopback*.rpm
+dnf5 -y copr disable zeno/scrcpy
+
 DESKTOP_PKGS=(
     noctalia
     greetd
