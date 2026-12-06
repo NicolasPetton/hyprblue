@@ -7,6 +7,7 @@ dnf5 -y copr enable lionheartp/Hyprland
 HYPRLAND_PKGS=(
     hyprland
     hyprland-devel
+    hyprland-guiutils
     xdg-desktop-portal-hyprland
     hyprshutdown
     hyprpicker
