@@ -32,7 +32,10 @@ ANDROIDCONNECT_PKGS=(
 )
 
 dnf5 -y install "${ANDROIDCONNECT_PKGS[@]}"
-dnf5 -y install /tmp/akmods-common/kmods/kmod-v4l2loopback*.rpm
+dnf5 -y install \
+    /tmp/akmods-common/common/v4l2loopback-*.rpm \
+    /tmp/akmods-common/kmods/kmod-v4l2loopback-*.rpm
+
 dnf5 -y copr disable zeno/scrcpy
 
 DESKTOP_PKGS=(
