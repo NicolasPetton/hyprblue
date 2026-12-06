@@ -19,6 +19,9 @@ FONT_PKGS=(
     liberation-mono-fonts
     google-carlito-fonts
     google-crosextra-caladea-fonts
+    # Documents
+    sil-gentium-basic-fonts # "Gentium Basic"
+    sil-gentium-basic-book-fonts # "Gentium Book Basic"
     # UI / coding
     abattis-cantarell-vf-fonts
     rsms-inter-vf-fonts # "Inter Variable": noctalia + greeter sync need it system-wide
