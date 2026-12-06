@@ -18,5 +18,3 @@ firewall-offline-cmd --zone=home --add-service=syncthing --add-service=samba
 firewall-offline-cmd --zone=home --add-port=53317/tcp --add-port=53317/udp
 # Jellyfin
 firewall-offline-cmd --zone=home --add-port=8096/tcp --add-port=7359/udp
-# KDE Connect
-firewall-offline-cmd --zone=home --add-service=kdeconnect
