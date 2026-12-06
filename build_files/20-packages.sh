@@ -40,6 +40,7 @@ DESKTOP_PKGS=(
 
 SYSTEM_PKGS=(
     emacs
+    gvfs # For Tramp
     git
     git-lfs
     ripgrep
