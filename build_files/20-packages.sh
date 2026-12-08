@@ -34,6 +34,8 @@ DESKTOP_PKGS=(
     brightnessctl
     ddcutil
     mpd
+    mpc
+    mpdris2
     tuned-ppd
     grim
     slurp
