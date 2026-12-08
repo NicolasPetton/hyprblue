@@ -1,0 +1,6 @@
+FROM registry.fedoraproject.org/fedora-toolbox:45
+
+# Install development tools
+RUN dnf install -y \
+    ShellCheck \
+    && dnf clean all
