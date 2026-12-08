@@ -33,6 +33,7 @@ DESKTOP_PKGS=(
     NetworkManager-tui
     brightnessctl
     ddcutil
+    mpd
     tuned-ppd
     grim
     slurp
