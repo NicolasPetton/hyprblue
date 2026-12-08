@@ -16,6 +16,7 @@ HYPRLAND_PKGS=(
 dnf5 -y install "${HYPRLAND_PKGS[@]}"
 dnf5 -y copr disable lionheartp/Hyprland
 
+# shellcheck disable=SC2016
 dnf5 -y install --nogpgcheck \
     --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' \
     terra-release
@@ -43,7 +44,6 @@ SYSTEM_PKGS=(
     gvfs # For Tramp
     git
     git-lfs
-    ShellCheck
     ripgrep
     make
     pass
