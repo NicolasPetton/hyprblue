@@ -23,6 +23,11 @@ dnf5 -y install --nogpgcheck \
 dnf5 -y install --enablerepo=terra noctalia-greeter
 dnf5 config-manager setopt 'terra*.enabled=0'
 
+RUN dnf5 -y copr enable nett00n/hyprland && \
+    dnf5 -y install mpv socat && \
+    dnf5 -y install --repo='copr:copr.fedorainfracloud.org:nett00n:hyprland' --repo=fedora --repo=updates mpvpaper && \
+    dnf5 -y copr disable nett00n/hyprland
+
 DESKTOP_PKGS=(
     noctalia
     greetd
