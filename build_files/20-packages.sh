@@ -43,7 +43,7 @@ SYSTEM_PKGS=(
     gvfs # For Tramp
     git
     git-lfs
-    ShellSHeck
+    ShellSheck
     ripgrep
     make
     pass
