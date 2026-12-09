@@ -56,6 +56,7 @@ SYSTEM_PKGS=(
     fuse-libs
     samba
     powertop
+    ncdu
     podman-compose
 )
 
