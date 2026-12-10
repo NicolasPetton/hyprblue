@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '05 10 * * *'  # 10:05am UTC everyday
+    - cron: '30 08 * * *'  # 08:30am UTC everyday, before the 11:00 local update check
   push:
     branches:
       - main
