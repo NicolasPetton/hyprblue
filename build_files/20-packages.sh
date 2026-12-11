@@ -40,6 +40,7 @@ DESKTOP_PKGS=(
     grim
     slurp
     xdg-user-dirs
+    wl-mirror
 )
 
 SYSTEM_PKGS=(
