@@ -1,0 +1,3 @@
+# Framework Laptop 16 keyboard module (QMK, 32ac:0012): let the logged-in user
+# access hidraw so VIA can configure it.
+KERNEL=="hidraw*", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0012", MODE="0660", TAG+="uaccess"
