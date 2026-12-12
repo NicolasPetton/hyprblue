@@ -4,7 +4,6 @@ set -ouex pipefail
 
 ### Services
 systemctl enable greetd.service
-systemctl enable kanata.service
 systemctl enable btrbk.timer
 systemctl enable smb.service nmb.service
 systemctl enable libvirtd.service

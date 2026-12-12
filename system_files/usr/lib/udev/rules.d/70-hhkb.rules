@@ -1,0 +1,2 @@
+# HHKB (PFU, vendor 04fe): let the logged-in user access hidraw for keymap tools.
+KERNEL=="hidraw*", ATTRS{idVendor}=="04fe", MODE="0660", TAG+="uaccess"

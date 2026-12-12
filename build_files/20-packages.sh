@@ -80,13 +80,3 @@ dnf5 -y install \
     "${SYSTEM_PKGS[@]}" \
     "${GAMING_PKGS[@]}" \
     "${VIRT_PKGS[@]}"
-
-KANATA_VERSION=1.11.0
-KANATA_ZIP_SHA256=d9f634afb4c7f078cc2aacf3998fd65b432d4d83296cc48a89f941525459b4e2
-
-curl -fsSL -o /tmp/kanata.zip \
-    "https://github.com/jtroo/kanata/releases/download/v${KANATA_VERSION}/linux-binaries-x64.zip"
-echo "${KANATA_ZIP_SHA256}  /tmp/kanata.zip" | sha256sum -c -
-unzip -o /tmp/kanata.zip kanata_linux_x64 -d /tmp/kanata
-install -m 0755 /tmp/kanata/kanata_linux_x64 /usr/bin/kanata
-rm -rf /tmp/kanata /tmp/kanata.zip

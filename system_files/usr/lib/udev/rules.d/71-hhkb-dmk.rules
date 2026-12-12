@@ -1,0 +1,2 @@
+# HHKB DMK (cafe:4014): let the logged-in user access hidraw for keymap tools.
+KERNEL=="hidraw*", ATTRS{idVendor}=="cafe", ATTRS{idProduct}=="4014", MODE="0660", TAG+="uaccess"
