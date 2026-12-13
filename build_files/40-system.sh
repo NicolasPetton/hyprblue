@@ -6,7 +6,6 @@ set -ouex pipefail
 systemctl enable greetd.service
 systemctl enable btrbk.timer
 systemctl enable smb.service nmb.service
-systemctl enable libvirtd.service
 
 systemctl --global enable oo7-daemon.service
 

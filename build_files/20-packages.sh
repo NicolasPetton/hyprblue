@@ -59,6 +59,7 @@ SYSTEM_PKGS=(
     powertop
     ncdu
     podman-compose
+    freerdp
 )
 
 GAMING_PKGS=(
@@ -66,17 +67,7 @@ GAMING_PKGS=(
     steam-devices
 )
 
-VIRT_PKGS=(
-    libvirt
-    qemu-kvm
-    virt-manager
-    virt-install
-    virt-viewer
-    freerdp
-)
-
 dnf5 -y install \
     "${DESKTOP_PKGS[@]}" \
     "${SYSTEM_PKGS[@]}" \
-    "${GAMING_PKGS[@]}" \
-    "${VIRT_PKGS[@]}"
+    "${GAMING_PKGS[@]}"
